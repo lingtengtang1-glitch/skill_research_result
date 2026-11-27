@@ -1,9 +1,9 @@
 skill_research_result 交付包清单
-生成时间: 2026-11-27 20:51:54
+生成时间: 2026-11-27 20:59:05
 
 文件                                                           大小(KB)  MD5
 --------------------------------------------------------------------------------------------------------------------
-01-报告样例\README.md                                               1.6  4673491BAA336EB7AE92825A6AF911BF
+01-报告样例\README.md                                               1.0  E68037EA376A980C4410056AEC9FFD04
 01-报告样例\失败报告\broken-task.report.json                            2.7  E3BABE9A6A21C8AC2818F025BF13E966
 01-报告样例\失败报告\broken-task.report.txt                             2.2  D83C32F165AA27B782A29AA649E2848A
 01-报告样例\失败报告\README.md                                          2.0  924B309F9BBF0E4C72B9541C9C9491CB
@@ -26,14 +26,14 @@ skill_research_result 交付包清单
 02-核心源码\orchestration\PowerliftingTask.java                     2.0  7BE85BF05C7583E926BF73E85D69B739
 02-核心源码\orchestration\PptxFormattingTask.java                   3.6  6C1B322D47099D6395ACA67B5849B3BE
 02-核心源码\orchestration\README.md                                 2.7  BD0E900A72B77BA89DF21603422F87BD
-02-核心源码\README.md                                               3.1  B01E7B43C458FB96C5BBF551D5A37F3D
+02-核心源码\README.md                                              10.5  94AE1C95F7F5EA0A33532A1B4D56B876
 02-核心源码\report\ChainRecorder.java                               6.3  92D5F6EE363FA47F1E6C3237BC8EA899
 02-核心源码\report\ChainReport.java                                 2.8  1F4ECE5CC133B39932389B3E4684EF1F
 02-核心源码\report\ChainRun.java                                    2.8  BAC2E9B3DA5A168563AB9CCC6B24DEB1
 02-核心源码\report\Finding.java                                     2.4  C7B4304C7BB7CF3736304958EE13B754
 02-核心源码\report\FindingCategory.java                             1.4  E2DA100D6CE7B3256B980E10539AD04A
 02-核心源码\report\NodeRun.java                                     3.5  F84FC9E8A7220FFD73148C240968A28D
-02-核心源码\report\README.md                                        2.6  FBE5B517242023D2780EF1C57D77BFB5
+02-核心源码\report\README.md                                        6.0  054D7BB8A7E10B8B47CD8335FBEBB698
 02-核心源码\report\ReportGenerator.java                             8.7  89BC1FB8892DEFB504C04DDE059B922F
 02-核心源码\report\ReportRenderer.java                              3.0  33740ECBFDCAAD610047B0B713618D4B
 02-核心源码\task\README.md                                          1.7  4F20D50C04AA6B901D830CD0BA64C28C
