@@ -1,0 +1,40 @@
+{
+	"chainId":"court-form-filling-1795779163644",
+	"failedNodes":0,
+	"findings":[],
+	"generatedAt":1795779166017,
+	"nodeTable":[
+		{
+			"nodeId":"n1-检查可填",
+			"skill":"pdf",
+			"status":"ok",
+			"durationMs":706,
+			"output":"This PDF has fillable form fields"
+		},
+		{
+			"nodeId":"n2-导出字段",
+			"skill":"pdf",
+			"status":"ok",
+			"durationMs":714,
+			"output":"D:\\skills_research\\rsi-skill-spring-boot\\skill-data\\reports\\court-form-filling\\f..."
+		},
+		{
+			"nodeId":"n3-映射案件信息",
+			"skill":"mapping",
+			"status":"ok",
+			"durationMs":0,
+			"output":"已填 12 个字段"
+		},
+		{
+			"nodeId":"n4-生成PDF",
+			"skill":"pdf",
+			"status":"ok",
+			"durationMs":931,
+			"output":"D:\\skills_research\\rsi-skill-spring-boot\\skill-data\\reports\\court-form-filling\\s..."
+		}
+	],
+	"summary":"全部 4 个节点执行成功",
+	"taskId":"court-form-filling",
+	"totalNodes":4,
+	"verdict":"passed"
+}
